@@ -1,0 +1,1841 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>何承锴 · 飞行签派员简历</title>
+    <style>
+        /* ===== 全局重置 & 变量 ===== */
+        *,
+        *::before,
+        *::after {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        :root {
+            --color-primary: #1a365d;
+            --color-primary-light: #2a4a7a;
+            --color-accent: #c9a84c;
+            --color-accent-light: #e0c66e;
+            --color-text: #1a1a2e;
+            --color-text-secondary: #3a3a4e;
+            --color-border: rgba(255, 255, 255, 0.2);
+            --shadow-card: 0 4px 24px rgba(0, 0, 0, 0.15);
+            --shadow-hover: 0 12px 40px rgba(0, 0, 0, 0.25);
+            --radius: 12px;
+            --radius-sm: 6px;
+            --transition: 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+            --font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif;
+            --nav-height: 64px;
+            --glass-bg: rgba(255, 255, 255, 0.75);
+            --glass-border: rgba(255, 255, 255, 0.3);
+        }
+        /* 深色模式 - 玻璃变暗 */
+        [data-theme="dark"] {
+            --color-primary: #8aabca;
+            --color-primary-light: #aac0da;
+            --color-text: #e8e8f0;
+            --color-text-secondary: #b0b8c8;
+            --color-border: rgba(60, 80, 110, 0.4);
+            --shadow-card: 0 4px 24px rgba(0, 0, 0, 0.6);
+            --shadow-hover: 0 12px 40px rgba(0, 0, 0, 0.8);
+            --glass-bg: rgba(10, 20, 35, 0.70);
+            --glass-border: rgba(60, 80, 110, 0.3);
+        }
+        html {
+            scroll-behavior: smooth;
+        }
+        body {
+            font-family: var(--font);
+            background: url('https://images.unsplash.com/photo-1542296332-2e4473faf563?w=1600&q=80') center center / cover fixed no-repeat;
+            color: var(--color-text);
+            line-height: 1.6;
+            transition: color var(--transition);
+            padding-top: var(--nav-height);
+            -webkit-font-smoothing: antialiased;
+            min-height: 100vh;
+            position: relative;
+        }
+        body::before {
+            content: '';
+            position: fixed;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.30);
+            z-index: 0;
+            transition: background var(--transition);
+            pointer-events: none;
+        }
+        [data-theme="dark"] body::before {
+            background: rgba(0, 0, 0, 0.55);
+        }
+
+        /* 云朵装饰 */
+        .cloud {
+            position: fixed;
+            background: rgba(255, 255, 255, 0.5);
+            border-radius: 50%;
+            filter: blur(2px) drop-shadow(0 4px 12px rgba(255, 255, 255, 0.2));
+            pointer-events: none;
+            z-index: 1;
+            animation: floatCloud 30s infinite alternate ease-in-out;
+        }
+        .cloud::before,
+        .cloud::after {
+            content: '';
+            position: absolute;
+            background: inherit;
+            border-radius: 50%;
+        }
+        .cloud-1 {
+            width: 160px;
+            height: 60px;
+            top: 12%;
+            left: 5%;
+            animation-duration: 28s;
+        }
+        .cloud-1::before {
+            width: 80px;
+            height: 80px;
+            top: -40px;
+            left: 20px;
+        }
+        .cloud-1::after {
+            width: 100px;
+            height: 70px;
+            top: -30px;
+            left: 60px;
+        }
+        .cloud-2 {
+            width: 200px;
+            height: 70px;
+            top: 25%;
+            right: 8%;
+            animation-duration: 35s;
+            animation-delay: -5s;
+        }
+        .cloud-2::before {
+            width: 100px;
+            height: 90px;
+            top: -50px;
+            left: 30px;
+        }
+        .cloud-2::after {
+            width: 120px;
+            height: 80px;
+            top: -40px;
+            left: 80px;
+        }
+        .cloud-3 {
+            width: 140px;
+            height: 50px;
+            top: 60%;
+            left: 2%;
+            animation-duration: 40s;
+            animation-delay: -10s;
+            opacity: 0.4;
+        }
+        .cloud-3::before {
+            width: 70px;
+            height: 60px;
+            top: -30px;
+            left: 15px;
+        }
+        .cloud-3::after {
+            width: 90px;
+            height: 60px;
+            top: -25px;
+            left: 50px;
+        }
+        .cloud-4 {
+            width: 180px;
+            height: 65px;
+            top: 70%;
+            right: 3%;
+            animation-duration: 32s;
+            animation-delay: -18s;
+            opacity: 0.3;
+        }
+        .cloud-4::before {
+            width: 90px;
+            height: 80px;
+            top: -45px;
+            left: 25px;
+        }
+        .cloud-4::after {
+            width: 110px;
+            height: 70px;
+            top: -35px;
+            left: 70px;
+        }
+        @keyframes floatCloud {
+            0% {
+                transform: translateX(0) scale(1);
+            }
+            100% {
+                transform: translateX(60px) scale(1.02);
+            }
+        }
+
+        a {
+            color: var(--color-primary);
+            text-decoration: none;
+            transition: color var(--transition);
+        }
+        a:hover {
+            color: var(--color-accent);
+        }
+        img,
+        svg {
+            display: block;
+        }
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 24px;
+            position: relative;
+            z-index: 2;
+        }
+
+        /* ===== 导航栏 ===== */
+        .navbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: var(--nav-height);
+            background: rgba(255, 255, 255, 0.55);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+            z-index: 1000;
+            display: flex;
+            align-items: center;
+            transition: background var(--transition), border-color var(--transition);
+        }
+        [data-theme="dark"] .navbar {
+            background: rgba(10, 20, 35, 0.60);
+            border-color: rgba(60, 80, 110, 0.3);
+        }
+        .navbar .container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            width: 100%;
+        }
+        .navbar .brand {
+            font-weight: 700;
+            font-size: 1.15rem;
+            color: var(--color-primary);
+            letter-spacing: 0.5px;
+            white-space: nowrap;
+        }
+        [data-theme="dark"] .navbar .brand {
+            color: var(--color-accent-light);
+        }
+        .navbar .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            list-style: none;
+            flex-wrap: wrap;
+        }
+        .navbar .nav-links a {
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 500;
+            color: var(--color-text-secondary);
+            transition: background var(--transition), color var(--transition);
+        }
+        .navbar .nav-links a:hover,
+        .navbar .nav-links a.active {
+            background: var(--color-primary);
+            color: #fff;
+        }
+        [data-theme="dark"] .navbar .nav-links a:hover,
+        [data-theme="dark"] .navbar .nav-links a.active {
+            background: var(--color-accent);
+            color: #1a1a2e;
+        }
+        .navbar .actions {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+        .navbar .actions button {
+            background: transparent;
+            border: none;
+            padding: 6px 10px;
+            border-radius: 20px;
+            cursor: pointer;
+            font-size: 1.1rem;
+            color: var(--color-text-secondary);
+            transition: background var(--transition), color var(--transition);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            line-height: 1;
+        }
+        .navbar .actions button:hover {
+            background: rgba(255, 255, 255, 0.3);
+            color: var(--color-text);
+        }
+        [data-theme="dark"] .navbar .actions button:hover {
+            background: rgba(255, 255, 255, 0.08);
+            color: #fff;
+        }
+
+        .nav-toggle {
+            display: none;
+            background: transparent;
+            border: none;
+            font-size: 1.4rem;
+            cursor: pointer;
+            color: var(--color-text);
+            padding: 4px 8px;
+        }
+        @media (max-width: 720px) {
+            .nav-toggle {
+                display: block;
+            }
+            .navbar .nav-links {
+                display: none;
+                flex-direction: column;
+                position: absolute;
+                top: var(--nav-height);
+                left: 0;
+                right: 0;
+                background: var(--glass-bg);
+                backdrop-filter: blur(16px);
+                border-bottom: 1px solid var(--color-border);
+                padding: 16px 24px;
+                gap: 6px;
+                box-shadow: var(--shadow-card);
+            }
+            .navbar .nav-links.open {
+                display: flex;
+            }
+            .navbar .nav-links a {
+                padding: 10px 16px;
+                width: 100%;
+                border-radius: var(--radius-sm);
+            }
+        }
+
+        /* ===== Hero ===== */
+        .hero {
+            padding: 48px 0 40px;
+            position: relative;
+            border-bottom: none;
+        }
+        .hero .container {
+            display: grid;
+            grid-template-columns: 1fr auto;
+            gap: 32px;
+            align-items: start;
+        }
+        .hero-content {
+            max-width: 720px;
+            background: var(--glass-bg);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            padding: 28px 32px;
+            border-radius: var(--radius);
+            box-shadow: var(--shadow-card);
+            border: 1px solid var(--glass-border);
+            transition: background var(--transition), box-shadow var(--transition), border-color var(--transition);
+        }
+        .hero-content .name {
+            font-size: 2.6rem;
+            font-weight: 700;
+            letter-spacing: 1px;
+            color: var(--color-primary);
+            line-height: 1.2;
+        }
+        [data-theme="dark"] .hero-content .name {
+            color: var(--color-accent-light);
+        }
+        .hero-content .title {
+            font-size: 1.1rem;
+            font-weight: 500;
+            color: var(--color-accent);
+            margin-top: 4px;
+            margin-bottom: 12px;
+        }
+        .hero-content .bio {
+            font-size: 1rem;
+            color: var(--color-text-secondary);
+            max-width: 600px;
+            margin-bottom: 16px;
+        }
+        .hero-content .badge-group {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-bottom: 20px;
+        }
+        .hero-content .badge-group .badge {
+            background: rgba(200, 210, 230, 0.4);
+            color: var(--color-text-secondary);
+            padding: 4px 14px;
+            border-radius: 20px;
+            font-size: 0.78rem;
+            font-weight: 500;
+            transition: background var(--transition), color var(--transition);
+            backdrop-filter: blur(4px);
+        }
+        [data-theme="dark"] .hero-content .badge-group .badge {
+            background: rgba(255, 255, 255, 0.08);
+            color: #c0c0d8;
+        }
+        .hero-content .contact-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px 20px;
+        }
+        .hero-content .contact-row .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 0.92rem;
+            color: var(--color-text-secondary);
+        }
+        .hero-content .contact-row .contact-item svg {
+            width: 18px;
+            height: 18px;
+            flex-shrink: 0;
+            fill: none;
+            stroke: currentColor;
+            stroke-width: 2;
+            stroke-linecap: round;
+            stroke-linejoin: round;
+        }
+        .hero-content .contact-row .contact-item a {
+            color: var(--color-text-secondary);
+            transition: color var(--transition);
+        }
+        .hero-content .contact-row .contact-item a:hover {
+            color: var(--color-primary);
+        }
+        [data-theme="dark"] .hero-content .contact-row .contact-item a:hover {
+            color: var(--color-accent-light);
+        }
+        .hero-content .contact-row .copy-btn {
+            background: transparent;
+            border: none;
+            cursor: pointer;
+            color: var(--color-text-secondary);
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-size: 0.8rem;
+            transition: background var(--transition), color var(--transition);
+        }
+        .hero-content .contact-row .copy-btn:hover {
+            background: rgba(200, 210, 230, 0.4);
+            color: var(--color-text);
+        }
+
+        .hero-avatar {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            overflow: hidden;
+            flex-shrink: 0;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+            background: var(--color-border);
+            transition: box-shadow var(--transition);
+            border: 3px solid rgba(255, 255, 255, 0.6);
+        }
+        .hero-avatar img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+        @media (max-width: 640px) {
+            .hero .container {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+            .hero-avatar {
+                width: 80px;
+                height: 80px;
+                justify-self: start;
+            }
+            .hero-content .name {
+                font-size: 2rem;
+            }
+            .hero-content {
+                padding: 20px 24px;
+            }
+        }
+
+        /* ===== 亮点成果 ===== */
+        .highlights {
+            padding: 48px 0 40px;
+            background: var(--glass-bg);
+            backdrop-filter: blur(8px);
+            -webkit-backdrop-filter: blur(8px);
+            border-radius: var(--radius);
+            box-shadow: var(--shadow-card);
+            border: 1px solid var(--color-border);
+            margin: 16px 0;
+            transition: background var(--transition), border-color var(--transition);
+            position: relative;
+            z-index: 2;
+        }
+        .highlights .container {
+            display: flex;
+            flex-direction: column;
+        }
+        .highlights-layout {
+            display: flex;
+            gap: 30px;
+            align-items: flex-start;
+            margin-top: 8px;
+        }
+        .highlights-left {
+            flex: 2;
+            min-width: 0;
+        }
+        .highlights-left .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 20px;
+        }
+        .highlights-left .card {
+            background: rgba(255, 255, 255, 0.4);
+            backdrop-filter: blur(4px);
+            border-radius: var(--radius);
+            padding: 18px 16px;
+            text-align: center;
+            transition: transform var(--transition), box-shadow var(--transition), background var(--transition);
+            border: 1px solid var(--color-border);
+            box-shadow: 0 2px 12px rgba(0, 20, 40, 0.06);
+        }
+        [data-theme="dark"] .highlights-left .card {
+            background: rgba(20, 30, 50, 0.4);
+        }
+        .highlights-left .card:hover {
+            transform: translateY(-4px);
+            box-shadow: var(--shadow-hover);
+        }
+        .highlights-left .card .number {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--color-accent);
+            line-height: 1.2;
+        }
+        .highlights-left .card .label {
+            font-size: 0.9rem;
+            color: var(--color-text-secondary);
+            margin-top: 2px;
+        }
+
+        .highlights-right {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+            align-items: center;
+            min-width: 120px;
+        }
+        .highlight-image {
+            width: 100%;
+            max-width: 220px;
+            border-radius: var(--radius);
+            overflow: hidden;
+            box-shadow: var(--shadow-card);
+            border: 1px solid var(--color-border);
+            background: var(--glass-bg);
+            backdrop-filter: blur(4px);
+            transition: transform var(--transition), box-shadow var(--transition);
+        }
+        .highlight-image:hover {
+            transform: scale(1.02);
+            box-shadow: var(--shadow-hover);
+        }
+        .highlight-image img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        /* 响应式 */
+        @media (max-width: 768px) {
+            .highlights-layout {
+                flex-direction: column;
+            }
+            .highlights-right {
+                flex-direction: row;
+                justify-content: center;
+                flex-wrap: wrap;
+                width: 100%;
+                gap: 14px;
+            }
+            .highlight-image {
+                max-width: 45%;
+            }
+            .highlights-left .grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+        @media (max-width: 480px) {
+            .highlights-left .grid {
+                grid-template-columns: 1fr 1fr;
+                gap: 12px;
+            }
+            .highlight-image {
+                max-width: 42%;
+            }
+            .highlights-right {
+                gap: 10px;
+            }
+        }
+
+        /* ===== 通用 Section ===== */
+        .section {
+            padding: 48px 0 40px;
+            background: var(--glass-bg);
+            backdrop-filter: blur(8px);
+            -webkit-backdrop-filter: blur(8px);
+            border-radius: var(--radius);
+            box-shadow: var(--shadow-card);
+            border: 1px solid var(--color-border);
+            margin: 16px 0;
+            transition: background var(--transition), border-color var(--transition);
+            position: relative;
+            z-index: 2;
+        }
+        .section-header {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 28px;
+        }
+        .section-header h2 {
+            font-size: 1.6rem;
+            font-weight: 700;
+            color: var(--color-primary);
+            letter-spacing: -0.3px;
+        }
+        [data-theme="dark"] .section-header h2 {
+            color: var(--color-accent-light);
+        }
+        .section-header .line {
+            flex: 1;
+            height: 2px;
+            background: linear-gradient(90deg, var(--color-accent), transparent);
+            border-radius: 2px;
+        }
+
+        /* ===== Tabs ===== */
+        .tabs {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+            margin-bottom: 24px;
+            border-bottom: 2px solid var(--color-border);
+            padding-bottom: 2px;
+        }
+        .tabs button {
+            background: transparent;
+            border: none;
+            padding: 8px 20px;
+            font-size: 0.92rem;
+            font-weight: 500;
+            color: var(--color-text-secondary);
+            cursor: pointer;
+            border-radius: var(--radius-sm) var(--radius-sm) 0 0;
+            transition: background var(--transition), color var(--transition), border-color var(--transition);
+            border-bottom: 2px solid transparent;
+            margin-bottom: -2px;
+            font-family: var(--font);
+        }
+        .tabs button:hover {
+            color: var(--color-text);
+            background: rgba(200, 210, 230, 0.3);
+        }
+        .tabs button[aria-selected="true"] {
+            color: var(--color-primary);
+            border-bottom-color: var(--color-accent);
+            background: transparent;
+        }
+        [data-theme="dark"] .tabs button[aria-selected="true"] {
+            color: var(--color-accent-light);
+            border-bottom-color: var(--color-accent);
+        }
+        .tab-panel {
+            display: none;
+            animation: fadeUp 0.3s ease;
+        }
+        .tab-panel[aria-hidden="false"] {
+            display: block;
+        }
+        @keyframes fadeUp {
+            from {
+                opacity: 0;
+                transform: translateY(12px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        @media (prefers-reduced-motion: reduce) {
+            .tab-panel {
+                animation: none;
+            }
+            .highlights-left .card:hover,
+            .highlight-image:hover {
+                transform: none;
+            }
+        }
+
+        /* ===== 时间线条目 ===== */
+        .timeline-item {
+            display: grid;
+            grid-template-columns: 140px 1fr;
+            gap: 16px 24px;
+            padding: 16px 0;
+            border-bottom: 1px solid var(--color-border);
+            transition: border-color var(--transition);
+        }
+        .timeline-item:last-child {
+            border-bottom: none;
+        }
+        .timeline-item .date {
+            font-weight: 600;
+            color: var(--color-accent);
+            font-size: 0.92rem;
+            white-space: nowrap;
+        }
+        .timeline-item .content h3 {
+            font-size: 1.05rem;
+            font-weight: 600;
+            color: var(--color-text);
+        }
+        .timeline-item .content .sub {
+            font-weight: 500;
+            color: var(--color-text-secondary);
+            font-size: 0.92rem;
+            margin-bottom: 4px;
+        }
+        .timeline-item .content ul {
+            list-style: none;
+            padding: 0;
+            margin-top: 4px;
+        }
+        .timeline-item .content ul li {
+            font-size: 0.92rem;
+            color: var(--color-text-secondary);
+            padding: 2px 0 2px 20px;
+            position: relative;
+        }
+        .timeline-item .content ul li::before {
+            content: "▹";
+            position: absolute;
+            left: 2px;
+            color: var(--color-accent);
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            .timeline-item {
+                grid-template-columns: 1fr;
+                gap: 4px;
+            }
+            .timeline-item .date {
+                font-size: 0.82rem;
+            }
+        }
+
+        /* ===== 技能矩阵 ===== */
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+        }
+        .skills-grid .skill-group {
+            background: rgba(255, 255, 255, 0.4);
+            backdrop-filter: blur(4px);
+            border-radius: var(--radius);
+            padding: 18px 20px;
+            border: 1px solid var(--color-border);
+            transition: background var(--transition), border-color var(--transition);
+        }
+        [data-theme="dark"] .skills-grid .skill-group {
+            background: rgba(20, 30, 50, 0.4);
+        }
+        .skills-grid .skill-group h4 {
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: var(--color-primary);
+            margin-bottom: 10px;
+            letter-spacing: 0.3px;
+            text-transform: uppercase;
+        }
+        [data-theme="dark"] .skills-grid .skill-group h4 {
+            color: var(--color-accent-light);
+        }
+        .skills-grid .skill-group .tag {
+            display: inline-block;
+            background: rgba(200, 210, 230, 0.3);
+            color: var(--color-text-secondary);
+            padding: 4px 14px;
+            border-radius: 20px;
+            font-size: 0.78rem;
+            font-weight: 500;
+            margin: 0 4px 6px 0;
+            border: 1px solid var(--color-border);
+            transition: background var(--transition), border-color var(--transition), color var(--transition);
+        }
+        [data-theme="dark"] .skills-grid .skill-group .tag {
+            background: rgba(255, 255, 255, 0.05);
+            border-color: rgba(255, 255, 255, 0.08);
+            color: #c0c0d8;
+        }
+
+        /* ===== 教育 ===== */
+        .edu-item {
+            display: grid;
+            grid-template-columns: 140px 1fr;
+            gap: 16px 24px;
+            padding: 12px 0;
+            border-bottom: 1px solid var(--color-border);
+        }
+        .edu-item:last-child {
+            border-bottom: none;
+        }
+        .edu-item .date {
+            font-weight: 600;
+            color: var(--color-accent);
+            font-size: 0.92rem;
+        }
+        .edu-item .content h3 {
+            font-size: 1.05rem;
+            font-weight: 600;
+            color: var(--color-text);
+        }
+        .edu-item .content .sub {
+            color: var(--color-text-secondary);
+            font-size: 0.92rem;
+        }
+        .edu-item .content .detail {
+            font-size: 0.88rem;
+            color: var(--color-text-secondary);
+            margin-top: 2px;
+        }
+        @media (max-width: 600px) {
+            .edu-item {
+                grid-template-columns: 1fr;
+                gap: 4px;
+            }
+            .edu-item .date {
+                font-size: 0.82rem;
+            }
+        }
+
+        /* ===== 生活 板块（原暑期生活，移到第三位） ===== */
+        .life-section {
+            padding: 48px 0 40px;
+            background: var(--glass-bg);
+            backdrop-filter: blur(8px);
+            -webkit-backdrop-filter: blur(8px);
+            border-radius: var(--radius);
+            box-shadow: var(--shadow-card);
+            border: 1px solid var(--color-border);
+            margin: 16px 0;
+            transition: background var(--transition), border-color var(--transition);
+            position: relative;
+            z-index: 2;
+        }
+        .life-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 24px;
+            margin-top: 8px;
+        }
+        .life-card {
+            background: rgba(255, 255, 255, 0.3);
+            backdrop-filter: blur(4px);
+            border-radius: var(--radius);
+            padding: 20px;
+            border: 1px solid var(--color-border);
+            transition: transform var(--transition), box-shadow var(--transition), background var(--transition);
+            box-shadow: 0 2px 12px rgba(0, 20, 40, 0.06);
+        }
+        [data-theme="dark"] .life-card {
+            background: rgba(20, 30, 50, 0.4);
+        }
+        .life-card:hover {
+            transform: translateY(-4px);
+            box-shadow: var(--shadow-hover);
+        }
+        .life-card h3 {
+            font-size: 1.2rem;
+            font-weight: 600;
+            color: var(--color-primary);
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        [data-theme="dark"] .life-card h3 {
+            color: var(--color-accent-light);
+        }
+
+        .life-card .photo-placeholder {
+            width: 100%;
+            padding-bottom: 66.67%;
+            background: rgba(200, 210, 230, 0.3);
+            border-radius: var(--radius-sm);
+            margin-bottom: 12px;
+            position: relative;
+            border: 1px dashed var(--color-border);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--color-text-secondary);
+            font-size: 0.9rem;
+            transition: background var(--transition);
+        }
+        [data-theme="dark"] .life-card .photo-placeholder {
+            background: rgba(255, 255, 255, 0.05);
+        }
+        .life-card .photo-placeholder span {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            text-align: center;
+            opacity: 0.7;
+            pointer-events: none;
+        }
+
+        .photo-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 8px;
+            margin-bottom: 12px;
+            border-radius: var(--radius-sm);
+            overflow: hidden;
+        }
+        .photo-grid img {
+            width: 100%;
+            aspect-ratio: 1 / 1;
+            object-fit: cover;
+            border-radius: 4px;
+            transition: transform var(--transition), box-shadow var(--transition);
+            cursor: pointer;
+        }
+        .photo-grid img:hover {
+            transform: scale(1.03);
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2);
+            z-index: 1;
+        }
+
+        .life-card p {
+            color: var(--color-text-secondary);
+            font-size: 0.95rem;
+            line-height: 1.5;
+        }
+
+        @media (max-width: 768px) {
+            .life-grid {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+            .photo-grid {
+                gap: 6px;
+            }
+        }
+
+        /* ===== 页脚 ===== */
+        .footer {
+            padding: 24px 0;
+            text-align: center;
+            font-size: 0.82rem;
+            color: var(--color-text-secondary);
+            border-top: 1px solid var(--color-border);
+            background: var(--glass-bg);
+            backdrop-filter: blur(8px);
+            transition: background var(--transition), border-color var(--transition);
+            position: relative;
+            z-index: 2;
+            margin-top: 16px;
+            border-radius: var(--radius);
+        }
+        .footer span {
+            opacity: 0.7;
+        }
+
+        /* ===== 返回顶部 ===== */
+        .back-top {
+            position: fixed;
+            bottom: 28px;
+            right: 28px;
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            background: var(--color-primary);
+            color: #fff;
+            border: none;
+            font-size: 1.2rem;
+            cursor: pointer;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+            transition: transform var(--transition), opacity var(--transition), background var(--transition);
+            opacity: 0;
+            pointer-events: none;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 999;
+        }
+        .back-top.visible {
+            opacity: 1;
+            pointer-events: auto;
+        }
+        .back-top:hover {
+            transform: scale(1.08);
+            background: var(--color-accent);
+        }
+        [data-theme="dark"] .back-top {
+            background: var(--color-accent);
+            color: #1a1a2e;
+        }
+        [data-theme="dark"] .back-top:hover {
+            background: var(--color-accent-light);
+        }
+
+        /* ===== 音乐控制按钮 ===== */
+        .music-btn {
+            position: fixed;
+            bottom: 82px;
+            right: 28px;
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            background: var(--color-primary);
+            color: #fff;
+            border: none;
+            font-size: 1.2rem;
+            cursor: pointer;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+            transition: transform var(--transition), background var(--transition), opacity var(--transition);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 998;
+            opacity: 0.85;
+        }
+        .music-btn:hover {
+            transform: scale(1.08);
+            background: var(--color-accent);
+            opacity: 1;
+        }
+        [data-theme="dark"] .music-btn {
+            background: var(--color-accent);
+            color: #1a1a2e;
+        }
+        [data-theme="dark"] .music-btn:hover {
+            background: var(--color-accent-light);
+        }
+        .music-btn.playing {
+            animation: pulse 2s infinite;
+        }
+        @keyframes pulse {
+            0%,
+            100% {
+                box-shadow: 0 0 0 0 rgba(201, 168, 76, 0.4);
+            }
+            50% {
+                box-shadow: 0 0 0 12px rgba(201, 168, 76, 0);
+            }
+        }
+
+        /* ===== 打印样式 ===== */
+        @media print {
+            body {
+                padding-top: 0;
+                background: #fff !important;
+                color: #1a1a2e !important;
+            }
+            body::before,
+            .cloud {
+                display: none !important;
+            }
+            .navbar,
+            .back-top,
+            .nav-toggle,
+            .hero-avatar,
+            .music-btn {
+                display: none !important;
+            }
+            .container {
+                max-width: 100%;
+                padding: 0 16px;
+            }
+            .hero {
+                padding: 16px 0;
+            }
+            .hero-content,
+            .highlights,
+            .section,
+            .life-section,
+            .footer {
+                background: #fff !important;
+                backdrop-filter: none !important;
+                box-shadow: none !important;
+                border: 1px solid #e2e4ea !important;
+                margin: 0 0 12px 0;
+                padding: 16px 20px;
+                border-radius: 0;
+            }
+            .highlights-left .card {
+                background: #f5f6fa !important;
+                border: 1px solid #e2e4ea;
+                box-shadow: none !important;
+                transform: none !important;
+            }
+            .highlights-left .card .number {
+                color: #1a365d;
+            }
+            .skills-grid .skill-group {
+                background: #f5f6fa !important;
+                border: 1px solid #e2e4ea;
+            }
+            .life-card {
+                background: #f5f6fa !important;
+                border: 1px solid #e2e4ea;
+                box-shadow: none !important;
+                transform: none !important;
+            }
+            .life-card .photo-placeholder {
+                background: #eaeef2 !important;
+                border-color: #ccc !important;
+            }
+            .photo-grid img {
+                border: 1px solid #ddd;
+            }
+            .tabs button {
+                border-bottom: 2px solid transparent;
+            }
+            .tabs button[aria-selected="true"] {
+                border-bottom-color: #1a365d;
+                color: #1a365d !important;
+            }
+            .timeline-item .date,
+            .edu-item .date {
+                color: #1a365d;
+            }
+            .section-header h2 {
+                color: #1a365d !important;
+            }
+            .hero-content .name {
+                color: #1a365d !important;
+            }
+            .hero-content .title {
+                color: #c9a84c;
+            }
+            .tab-panel {
+                display: block !important;
+            }
+            .tab-panel[aria-hidden="true"] {
+                display: none !important;
+            }
+            .tabs button {
+                display: inline-block;
+            }
+            .footer {
+                border-top: 1px solid #e2e4ea;
+                background: #fff !important;
+            }
+            * {
+                box-shadow: none !important;
+            }
+            .hero-content .contact-row .copy-btn {
+                display: none;
+            }
+            .tab-panel {
+                display: block !important;
+                animation: none !important;
+                opacity: 1 !important;
+                transform: none !important;
+            }
+            .tab-panel[aria-hidden="true"] {
+                display: none !important;
+            }
+            .tabs {
+                display: none !important;
+            }
+            .tab-panel {
+                margin-top: 12px;
+            }
+            .timeline-item {
+                break-inside: avoid;
+            }
+            .skills-grid {
+                break-inside: avoid;
+            }
+            .highlights .grid {
+                break-inside: avoid;
+            }
+            .edu-item {
+                break-inside: avoid;
+            }
+            .highlight-image {
+                border: 1px solid #ccc;
+                background: #fff !important;
+            }
+        }
+
+        /* ===== 辅助 ===== */
+        .sr-only {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            padding: 0;
+            margin: -1px;
+            overflow: hidden;
+            clip: rect(0, 0, 0, 0);
+            border: 0;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 云朵装饰 -->
+    <div class="cloud cloud-1"></div>
+    <div class="cloud cloud-2"></div>
+    <div class="cloud cloud-3"></div>
+    <div class="cloud cloud-4"></div>
+
+    <!-- ===== 背景音乐（使用同级目录下的 some.mp3，默认为开启状态） ===== -->
+    <audio id="bg-music" loop>
+        <source src="some.mp3" type="audio/mpeg">
+        您的浏览器不支持音频播放，请升级浏览器。
+    </audio>
+
+    <!-- ===== 导航栏（顺序：亮点 → 经历 → 生活 → 技能 → 教育） ===== -->
+    <nav class="navbar" role="navigation" aria-label="主导航">
+        <div class="container">
+            <div class="brand">何承锴</div>
+            <button class="nav-toggle" aria-label="切换导航菜单" aria-expanded="false">☰</button>
+            <ul class="nav-links" role="menubar">
+                <li role="none"><a href="#highlights" role="menuitem">亮点</a></li>
+                <li role="none"><a href="#experience" role="menuitem">经历</a></li>
+                <li role="none"><a href="#life" role="menuitem">生活</a></li>
+                <li role="none"><a href="#skills" role="menuitem">技能</a></li>
+                <li role="none"><a href="#education" role="menuitem">教育</a></li>
+            </ul>
+            <div class="actions">
+                <button class="theme-toggle" aria-label="切换深浅色模式" title="切换主题">🌓</button>
+                <button class="print-btn" aria-label="打印简历" title="打印">🖨️</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ===== Hero ===== -->
+    <header class="hero" id="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="name">何承锴</div>
+                <div class="title">飞行签派员培训生 · 运行控制岗</div>
+                <p class="bio">
+                    中国民航大学交通管理（飞行签派方向）本科生，GPA 3.65/4.0（专业前15%）。
+                    具备国航运行控制中心及天津机场实习经验，熟悉飞行计划制作、运行控制、航路优化与签派放行全流程。
+                    对民航事业怀有深厚热情，坚信「每一次安全放行都是对生命的敬畏」。
+                </p>
+                <div class="badge-group">
+                    <span class="badge">✈️ 签派专业</span>
+                    <span class="badge">📊 数据分析</span>
+                    <span class="badge">🇬🇧 CET-6 568</span>
+                    <span class="badge">🐍 Python</span>
+                    <span class="badge">📈 运行控制</span>
+                </div>
+                <div class="contact-row">
+                    <span class="contact-item">
+                        <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                        <a href="tel:13908117904">139-0811-7904</a>
+                    </span>
+                    <span class="contact-item">
+                        <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                        <span id="email-display">hechengkai@cauc.edu.cn</span>
+                        <button class="copy-btn" data-copy="hechengkai@cauc.edu.cn" aria-label="复制邮箱">📋</button>
+                    </span>
+                    <span class="contact-item">
+                        <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                        天津
+                    </span>
+                </div>
+            </div>
+            <div class="hero-avatar">
+                <img src="大头照.jpg" alt="何承锴头像" />
+            </div>
+        </div>
+    </header>
+
+    <!-- ===== 亮点成果 ===== -->
+    <section class="highlights" id="highlights" aria-labelledby="highlights-title">
+        <div class="container">
+            <div class="section-header">
+                <h2 id="highlights-title">亮点成果</h2>
+                <span class="line"></span>
+            </div>
+            <div class="highlights-layout">
+                <div class="highlights-left">
+                    <div class="grid">
+                        <div class="card"><div class="number">100%</div><div class="label">放行检查准确率 · 8架次</div></div>
+                        <div class="card"><div class="number">8min → 2min</div><div class="label">签派单据检索效率提升</div></div>
+                        <div class="card"><div class="number">¥250万</div><div class="label">年燃油成本节省（模拟）</div></div>
+                        <div class="card"><div class="number">82.3%</div><div class="label">航班延误预测准确率</div></div>
+                    </div>
+                </div>
+                <div class="highlights-right">
+                    <div class="highlight-image">
+                        <img src="通知书1.jpg" alt="录取通知书 1" loading="lazy" />
+                    </div>
+                    <div class="highlight-image">
+                        <img src="通知书3.jpg" alt="录取通知书 3" loading="lazy" />
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== 经历（Tabs） ===== -->
+    <section class="section" id="experience" aria-labelledby="exp-title">
+        <div class="container">
+            <div class="section-header">
+                <h2 id="exp-title">经历</h2>
+                <span class="line"></span>
+            </div>
+            <div class="tabs" role="tablist" aria-label="经历分类">
+                <button role="tab" aria-selected="true" aria-controls="panel-internship" id="tab-internship">实习经历</button>
+                <button role="tab" aria-selected="false" aria-controls="panel-project" id="tab-project">项目经历</button>
+                <button role="tab" aria-selected="false" aria-controls="panel-student" id="tab-student">学生工作</button>
+            </div>
+
+            <!-- 实习经历 -->
+            <div class="tab-panel" role="tabpanel" id="panel-internship" aria-labelledby="tab-internship" aria-hidden="false">
+                <div class="timeline-item">
+                    <div class="date">2028.07 – 2028.09</div>
+                    <div class="content">
+                        <h3>中国国际航空股份有限公司 · 运行控制中心</h3>
+                        <div class="sub">签派实习岗 · 北京</div>
+                        <ul>
+                            <li>跟随资深签派员完成每日 30+ 架次航班飞行计划审核与放行评估，独立完成 8 架次国内航线放行前检查，覆盖京沪、京广等 12 条高密度航线，放行准确率 100%。</li>
+                            <li>参与每日运行协调会，汇总 15 个重点机场气象趋势与航行通告，独立撰写运行风险简报 23 份，被采纳预警建议 6 条。</li>
+                            <li>模拟处置 3 次大面积延误场景，优化备降方案与燃油策略，深圳-北京备降郑州案例中预估额外成本降低约 18%。</li>
+                            <li>协助整理 200+ 份飞行放行单，设计电子化归档分类体系，检索时间从平均 8 分钟缩短至 2 分钟以内。</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="date">2028.01 – 2028.02</div>
+                    <div class="content">
+                        <h3>天津滨海国际机场 · 运行指挥中心</h3>
+                        <div class="sub">见习岗 · 天津</div>
+                        <ul>
+                            <li>实地观摩机场运行指挥全流程，参与机位分配、除冰调度、应急响应等 6 个环节跟岗学习，完成见习日志 40 余页。</li>
+                            <li>协助统计 2027 年全年航班正常性数据，利用 Excel 数据透视表分析延误原因分布，发现“流量控制”占比最高（37.2%）。</li>
+                            <li>参与桌面应急演练，模拟航空器跑道外迫降场景，独立完成签派席位信息通报与记录，获“反应迅速、流程清晰”评价。</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 项目经历 -->
+            <div class="tab-panel" role="tabpanel" id="panel-project" aria-labelledby="tab-project" aria-hidden="true">
+                <div class="timeline-item">
+                    <div class="date">2028.10 – 2028.12</div>
+                    <div class="content">
+                        <h3>跨区域航线燃油优化方案设计</h3>
+                        <div class="sub">项目负责人 · 校级大创优秀结题</div>
+                        <ul>
+                            <li>针对华北-西南航线群收集 1,200 条历史 QAR 数据，利用 Python 分析高度层、航路走向与油耗关系。</li>
+                            <li>提出“阶梯巡航高度优化 + 灵活航路优选”方案，单班次平均节油 87 kg，年节省燃油成本约 250 万元（按航油 5,500 元/吨测算）。</li>
+                            <li>撰写项目报告 48 页，成果被推荐至《民航管理》期刊投稿。</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="date">2028.03 – 2028.06</div>
+                    <div class="content">
+                        <h3>签派员情景意识失效案例库建设</h3>
+                        <div class="sub">核心成员 · 学院优秀学术创新项目二等奖</div>
+                        <ul>
+                            <li>系统梳理 2018-2027 年国内外 42 起签派相关不安全事件，按“人-机-环-管”四维度分类归因，建立标签化案例数据库。</li>
+                            <li>提炼“疲劳管理”“信息过载”“确认偏误”三大高频认知陷阱，设计情景意识自查清单（12 项），纳入《签派资源管理》课程辅助教学。</li>
+                            <li>输出分析报告 2.6 万字。</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="date">2028.12 – 2029.04</div>
+                    <div class="content">
+                        <h3>全国大学生交通运输科技大赛</h3>
+                        <div class="sub">项目队长 · 华北赛区二等奖 · 全国总决赛入围</div>
+                        <ul>
+                            <li>选题《基于机器学习的航班延误预测与签派主动干预策略研究》，统筹 4 人团队分工与进度管理。</li>
+                            <li>使用随机森林模型对 3 万条历史航班数据训练，预测延误（≥30 min）准确率达 82.3%，优于传统经验判断的 65%。</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 学生工作 -->
+            <div class="tab-panel" role="tabpanel" id="panel-student" aria-labelledby="tab-student" aria-hidden="true">
+                <div class="timeline-item">
+                    <div class="date">2026.09 – 至今</div>
+                    <div class="content">
+                        <h3>中国民航大学 交通管理专业 2026 级</h3>
+                        <div class="sub">班长</div>
+                        <ul>
+                            <li>统筹班级 38 名同学日常事务管理，组织学风建设活动 15 次，班级挂科率从 12% 降至 4.3%。</li>
+                            <li>策划并主持“民航人的家国情怀”主题班会 3 场，邀请国航、南航在职签派员校友返校交流 2 次。</li>
+                            <li>牵头组建班级互助小组，实现考试周全员覆盖，获辅导员“最具责任心的班长”评价。</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== 生活（原暑期生活，已移到第三位） ===== -->
+    <section class="life-section" id="life" aria-labelledby="life-title">
+        <div class="container">
+            <div class="section-header">
+                <h2 id="life-title">🌞 生活</h2>
+                <span class="line"></span>
+            </div>
+            <div class="life-grid">
+
+                <!-- 玩转乐山 -->
+                <div class="life-card">
+                    <h3>🏔️ 玩转乐山</h3>
+                    <div class="photo-grid">
+                        <img src="金顶6.jpg" alt="金顶 6" loading="lazy" />
+                        <img src="金顶2.jpg" alt="金顶 2" loading="lazy" />
+                        <img src="金顶1.jpg" alt="金顶 1" loading="lazy" />
+                        <img src="金顶5.jpg" alt="金顶 5" loading="lazy" />
+                    </div>
+                    <p>乐山金顶的绝美风光，云海、日出与佛光，每一帧都是大自然的馈赠。</p>
+                </div>
+
+                <!-- 唐家河爬山 -->
+                <div class="life-card">
+                    <h3>🌲 唐家河爬山</h3>
+                    <div class="photo-grid">
+                        <img src="唐家河4.jpg" alt="唐家河 4" loading="lazy" />
+                        <img src="唐家河2.jpg" alt="唐家河 2" loading="lazy" />
+                        <img src="唐家河3.jpg" alt="唐家河 3" loading="lazy" />
+                        <img src="唐家河1.jpg" alt="唐家河 1" loading="lazy" />
+                    </div>
+                    <p>穿行于唐家河的自然秘境，青山绿水间感受徒步的酣畅与野趣。</p>
+                </div>
+
+                <!-- 重庆修行 -->
+                <div class="life-card">
+                    <h3>🏙️ 重庆修行</h3>
+                    <div class="photo-grid">
+                        <img src="红岩1.jpg" alt="红岩 1" loading="lazy" />
+                        <img src="红岩2.jpg" alt="红岩 2" loading="lazy" />
+                        <img src="红岩4.jpg" alt="红岩 4" loading="lazy" />
+                        <img src="老师1.jpg" alt="老师 1" loading="lazy" />
+                    </div>
+                    <p>红岩精神薪火相传，在山城重庆聆听历史回响，汲取奋进力量。</p>
+                </div>
+
+                <!-- IELTS -->
+                <div class="life-card">
+                    <h3>📚 IELTS</h3>
+                    <div class="photo-grid">
+                        <img src="鸭屎1.jpg" alt="鸭屎 1" loading="lazy" />
+                        <img src="鸭屎2.jpg" alt="鸭屎 2" loading="lazy" />
+                        <img src="鸭屎3.jpg" alt="鸭屎 3" loading="lazy" />
+                        <img src="鸭屎4.jpg" alt="鸭屎 4" loading="lazy" />
+                    </div>
+                    <p>备考雅思的日夜，在单词与真题中沉淀，向更高的语言能力迈进。</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== 技能矩阵 ===== -->
+    <section class="section" id="skills" aria-labelledby="skills-title">
+        <div class="container">
+            <div class="section-header">
+                <h2 id="skills-title">专业技能</h2>
+                <span class="line"></span>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-group">
+                    <h4>✈️ 签派专业</h4>
+                    <span class="tag">飞行计划制作</span>
+                    <span class="tag">运行控制</span>
+                    <span class="tag">航路优化</span>
+                    <span class="tag">气象报文解读</span>
+                    <span class="tag">NOTAM 分析</span>
+                    <span class="tag">载重平衡计算</span>
+                    <span class="tag">ETOPS 运行规划</span>
+                    <span class="tag">MEL/CDL 放行决策</span>
+                    <span class="tag">CAAC/FAA 法规</span>
+                </div>
+                <div class="skill-group">
+                    <h4>📊 数据分析</h4>
+                    <span class="tag">Python (Pandas/Matplotlib/NumPy)</span>
+                    <span class="tag">SQL 查询</span>
+                    <span class="tag">Excel 高级应用</span>
+                    <span class="tag">数据可视化</span>
+                </div>
+                <div class="skill-group">
+                    <h4>🌐 语言能力</h4>
+                    <span class="tag">CET-6 568 分</span>
+                    <span class="tag">ICAO 航空英语</span>
+                    <span class="tag">航行通告阅读</span>
+                    <span class="tag">FAA AC 文档</span>
+                </div>
+                <div class="skill-group">
+                    <h4>🛠️ 办公 &amp; 系统</h4>
+                    <span class="tag">Word / PowerPoint</span>
+                    <span class="tag">Visio 流程图</span>
+                    <span class="tag">XMind 思维导图</span>
+                    <span class="tag">AutoCAD 识图</span>
+                    <span class="tag">ATC 模拟机</span>
+                    <span class="tag">AOC 架构</span>
+                    <span class="tag">签派放行系统</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== 教育与证书 ===== -->
+    <section class="section" id="education" aria-labelledby="edu-title">
+        <div class="container">
+            <div class="section-header">
+                <h2 id="edu-title">教育 · 证书</h2>
+                <span class="line"></span>
+            </div>
+            <div class="edu-item">
+                <div class="date">2026.09 – 2030.06</div>
+                <div class="content">
+                    <h3>中国民航大学</h3>
+                    <div class="sub">交通管理（飞行签派方向）· 本科</div>
+                    <div class="detail">GPA 3.65/4.0（专业排名 6/42，前 15%）· 天津</div>
+                    <div class="detail">主修：航空法规与运行管理 94、飞行性能与计划 91、航空气象学 89、空中交通管理 92、航空公司运行控制 90、机场运行管理 88、签派资源管理 93、航空安全管理 87、人为因素 86、民航运输经济 85</div>
+                    <div class="detail">毕业设计（拟）：《基于多源气象数据的进近阶段签派放行风险评估模型研究》</div>
+                </div>
+            </div>
+            <div class="edu-item">
+                <div class="date">2030.09 – 2033.06</div>
+                <div class="content">
+                    <h3>北京航空航天大学</h3>
+                    <div class="sub">交通运输规划与管理 · 硕士研究生（拟入学）</div>
+                    <div class="detail">北京</div>
+                </div>
+            </div>
+            <div style="margin-top:20px;display:flex;flex-wrap:wrap;gap:8px;">
+                <span class="tag" style="background:rgba(200,210,230,0.3);padding:6px 18px;border-radius:20px;font-size:0.82rem;">🏅 国家励志奖学金 2028</span>
+                <span class="tag" style="background:rgba(200,210,230,0.3);padding:6px 18px;border-radius:20px;font-size:0.82rem;">🏅 交通科技大赛 华北赛区二等奖</span>
+                <span class="tag" style="background:rgba(200,210,230,0.3);padding:6px 18px;border-radius:20px;font-size:0.82rem;">🏅 优秀学生干部 2028</span>
+                <span class="tag" style="background:rgba(200,210,230,0.3);padding:6px 18px;border-radius:20px;font-size:0.82rem;">🏅 学术创新项目二等奖</span>
+                <span class="tag" style="background:rgba(200,210,230,0.3);padding:6px 18px;border-radius:20px;font-size:0.82rem;">🏅 校级二等奖学金 2027</span>
+                <span class="tag" style="background:rgba(200,210,230,0.3);padding:6px 18px;border-radius:20px;font-size:0.82rem;">🏅 NECCS C类三等奖</span>
+                <span class="tag" style="background:rgba(200,210,230,0.3);padding:6px 18px;border-radius:20px;font-size:0.82rem;">📘 CET-6 568</span>
+                <span class="tag" style="background:rgba(200,210,230,0.3);padding:6px 18px;border-radius:20px;font-size:0.82rem;">📘 飞行签派员基础培训合格证（在读）</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== 页脚 ===== -->
+    <footer class="footer">
+        <div class="container">
+            <span>© 2026 何承锴 · 简历为前瞻性规划版本，基于 2026 年入学推算</span>
+            <br />
+            <span style="font-size:0.75rem;opacity:0.6;">更新: 2026.08 · 设计: 单页品牌站</span>
+        </div>
+    </footer>
+
+    <!-- ===== 返回顶部 ===== -->
+    <button class="back-top" id="backTop" aria-label="返回顶部">↑</button>
+
+    <!-- ===== 音乐控制按钮（默认显示播放状态） ===== -->
+    <button class="music-btn playing" id="musicBtn" aria-label="背景音乐控制" title="点击切换音乐">
+        🎵
+    </button>
+
+    <!-- ===== JavaScript ===== -->
+    <script>
+        (function() {
+            'use strict';
+
+            // ---------- 主题切换 ----------
+            const themeToggle = document.querySelector('.theme-toggle');
+            const html = document.documentElement;
+            const stored = localStorage.getItem('theme');
+            if (stored === 'dark') {
+                html.setAttribute('data-theme', 'dark');
+            } else if (stored === 'light') {
+                html.removeAttribute('data-theme');
+            } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+                html.setAttribute('data-theme', 'dark');
+            }
+            themeToggle.addEventListener('click', function() {
+                const isDark = html.getAttribute('data-theme') === 'dark';
+                if (isDark) {
+                    html.removeAttribute('data-theme');
+                    localStorage.setItem('theme', 'light');
+                } else {
+                    html.setAttribute('data-theme', 'dark');
+                    localStorage.setItem('theme', 'dark');
+                }
+            });
+
+            // ---------- 打印 ----------
+            document.querySelector('.print-btn').addEventListener('click', function() {
+                window.print();
+            });
+
+            // ---------- 移动端导航 ----------
+            const navToggle = document.querySelector('.nav-toggle');
+            const navLinks = document.querySelector('.navbar .nav-links');
+            navToggle.addEventListener('click', function() {
+                const open = navLinks.classList.toggle('open');
+                navToggle.setAttribute('aria-expanded', open);
+            });
+            navLinks.querySelectorAll('a').forEach(function(link) {
+                link.addEventListener('click', function() {
+                    navLinks.classList.remove('open');
+                    navToggle.setAttribute('aria-expanded', 'false');
+                });
+            });
+
+            // ---------- Tabs ----------
+            const tabs = document.querySelectorAll('.tabs button');
+            const panels = {};
+            document.querySelectorAll('.tab-panel').forEach(function(p) {
+                panels[p.id] = p;
+            });
+
+            function activateTab(tab) {
+                tabs.forEach(function(btn) {
+                    btn.setAttribute('aria-selected', 'false');
+                });
+                tab.setAttribute('aria-selected', 'true');
+                const targetId = tab.getAttribute('aria-controls');
+                Object.keys(panels).forEach(function(id) {
+                    const panel = panels[id];
+                    if (id === targetId) {
+                        panel.setAttribute('aria-hidden', 'false');
+                    } else {
+                        panel.setAttribute('aria-hidden', 'true');
+                    }
+                });
+            }
+
+            tabs.forEach(function(tab) {
+                tab.addEventListener('click', function() {
+                    activateTab(tab);
+                });
+                tab.addEventListener('keydown', function(e) {
+                    const parent = tab.closest('.tabs');
+                    const btns = Array.from(parent.querySelectorAll('button'));
+                    const idx = btns.indexOf(tab);
+                    let nextIdx = -1;
+                    if (e.key === 'ArrowRight' || e.key === 'ArrowDown') {
+                        e.preventDefault();
+                        nextIdx = (idx + 1) % btns.length;
+                    } else if (e.key === 'ArrowLeft' || e.key === 'ArrowUp') {
+                        e.preventDefault();
+                        nextIdx = (idx - 1 + btns.length) % btns.length;
+                    }
+                    if (nextIdx >= 0) {
+                        btns[nextIdx].focus();
+                        activateTab(btns[nextIdx]);
+                    }
+                });
+            });
+
+            // ---------- 复制邮箱 ----------
+            document.querySelectorAll('.copy-btn').forEach(function(btn) {
+                btn.addEventListener('click', function() {
+                    const text = this.getAttribute('data-copy');
+                    if (navigator.clipboard && navigator.clipboard.writeText) {
+                        navigator.clipboard.writeText(text).then(function() {
+                            const orig = btn.textContent;
+                            btn.textContent = '✓';
+                            setTimeout(function() { btn.textContent = orig; }, 1600);
+                        }).catch(function() { fallbackCopy(text, btn); });
+                    } else {
+                        fallbackCopy(text, btn);
+                    }
+                });
+            });
+
+            function fallbackCopy(text, btn) {
+                const ta = document.createElement('textarea');
+                ta.value = text;
+                ta.style.position = 'fixed';
+                ta.style.opacity = '0';
+                document.body.appendChild(ta);
+                ta.select();
+                try {
+                    document.execCommand('copy');
+                    const orig = btn.textContent;
+                    btn.textContent = '✓';
+                    setTimeout(function() { btn.textContent = orig; }, 1600);
+                } catch (e) { /* ignore */ }
+                document.body.removeChild(ta);
+            }
+
+            // ---------- 返回顶部 ----------
+            const backTop = document.getElementById('backTop');
+            window.addEventListener('scroll', function() {
+                if (window.scrollY > 400) {
+                    backTop.classList.add('visible');
+                } else {
+                    backTop.classList.remove('visible');
+                }
+            });
+            backTop.addEventListener('click', function() {
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            });
+
+            // ---------- 导航锚点高亮 ----------
+            const navAnchors = document.querySelectorAll('.navbar .nav-links a');
+            const sections = [];
+            navAnchors.forEach(function(a) {
+                const target = document.querySelector(a.getAttribute('href'));
+                if (target) sections.push({ el: target, link: a });
+            });
+
+            function highlightNav() {
+                let activeId = '';
+                sections.forEach(function(item) {
+                    const rect = item.el.getBoundingClientRect();
+                    if (rect.top <= 120 && rect.bottom > 60) {
+                        activeId = item.link.getAttribute('href');
+                    }
+                });
+                navAnchors.forEach(function(a) {
+                    a.classList.toggle('active', a.getAttribute('href') === activeId);
+                });
+            }
+            window.addEventListener('scroll', highlightNav);
+            window.addEventListener('resize', highlightNav);
+            highlightNav();
+
+            // ---------- 减少动效 ----------
+            const media = window.matchMedia('(prefers-reduced-motion: reduce)');
+            if (media.matches) {
+                document.querySelectorAll('.tab-panel').forEach(function(p) {
+                    p.style.animation = 'none';
+                });
+                document.querySelectorAll('.highlights-left .card').forEach(function(c) {
+                    c.style.transition = 'none';
+                });
+                document.querySelectorAll('.highlight-image').forEach(function(c) {
+                    c.style.transition = 'none';
+                });
+                document.querySelectorAll('.life-card').forEach(function(c) {
+                    c.style.transition = 'none';
+                });
+                document.querySelectorAll('.photo-grid img').forEach(function(c) {
+                    c.style.transition = 'none';
+                });
+            }
+
+            // ============================================================
+            // ---------- 背景音乐控制（默认为开启状态） ----------
+            // ============================================================
+            const audio = document.getElementById('bg-music');
+            const musicBtn = document.getElementById('musicBtn');
+            let isPlaying = false;
+            let userInteracted = false;
+
+            // 默认显示播放状态
+            musicBtn.textContent = '🎵';
+            musicBtn.classList.add('playing');
+
+            // 尝试自动播放
+            function tryAutoPlay() {
+                audio.play().then(() => {
+                    isPlaying = true;
+                    console.log('✅ 背景音乐自动播放成功 (some.mp3)');
+                }).catch((err) => {
+                    console.warn('⏸️ 自动播放被阻止，等待用户交互');
+                    isPlaying = false;
+                    // 按钮保持显示 🎵（表示音乐处于开启状态，等待用户点击页面触发）
+                });
+            }
+
+            // 页面加载后立即尝试播放
+            window.addEventListener('load', function() {
+                audio.volume = 0.6;
+                tryAutoPlay();
+            });
+
+            // 用户首次点击页面任意位置时触发播放（绕过浏览器限制）
+            function handleFirstInteraction() {
+                if (!userInteracted) {
+                    userInteracted = true;
+                    if (!isPlaying) {
+                        audio.play().then(() => {
+                            isPlaying = true;
+                            console.log('✅ 用户交互后音乐开始播放');
+                        }).catch((e) => {
+                            console.warn('⚠️ 播放失败:', e);
+                        });
+                    }
+                    // 移除监听器
+                    document.removeEventListener('click', handleFirstInteraction);
+                    document.removeEventListener('touchstart', handleFirstInteraction);
+                    document.removeEventListener('keydown', handleFirstInteraction);
+                }
+            }
+
+            document.addEventListener('click', handleFirstInteraction);
+            document.addEventListener('touchstart', handleFirstInteraction);
+            document.addEventListener('keydown', handleFirstInteraction);
+
+            // 音乐按钮点击切换播放/暂停
+            musicBtn.addEventListener('click', function(e) {
+                e.stopPropagation();
+                if (isPlaying) {
+                    audio.pause();
+                    isPlaying = false;
+                    musicBtn.textContent = '🔇';
+                    musicBtn.classList.remove('playing');
+                    console.log('⏸️ 音乐已暂停');
+                } else {
+                    audio.play().then(() => {
+                        isPlaying = true;
+                        musicBtn.textContent = '🎵';
+                        musicBtn.classList.add('playing');
+                        console.log('▶️ 音乐已播放');
+                    }).catch((e) => {
+                        console.warn('⚠️ 播放失败:', e);
+                    });
+                }
+            });
+
+            audio.addEventListener('ended', function() {
+                if (isPlaying) {
+                    audio.play().catch(() => {});
+                }
+            });
+
+            audio.addEventListener('error', function(e) {
+                console.warn('⚠️ 音频加载失败，请检查 some.mp3 是否存在');
+                musicBtn.textContent = '❌';
+                musicBtn.classList.remove('playing');
+            });
+
+            console.log('✅ 简历站点加载完成 · 何承锴 · 背景音乐 (some.mp3) 默认为开启状态');
+        })();
+    </script>
+</body>
+</html>
